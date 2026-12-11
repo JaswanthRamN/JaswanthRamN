@@ -31,7 +31,7 @@ Each project starts with a business question and ends with an answer. All of the
 **Question:** What happens to a warehouse network when a key supplier shuts down during a demand spike?<br>
 **What I built:** A simulator of 3 warehouses, 30 products and 5 suppliers, with a live dashboard to compare "normal" vs. "disruption".<br>
 **What I found:** Orders filled on time dropped from **99% to 85%** and costs **nearly tripled**. Keeping a little extra stock costs far less than running out.<br>
-<sub>Python · SQL · FastAPI · Streamlit</sub>
+<sub>Python · SQL · FastAPI · Streamlit</sub> · <a href="https://jaswanth-supply-chain-twin.streamlit.app"><b>▶ Try the live demo</b></a>
 
 ### 🚗 [Car Dealership Sales & Service Analytics](https://github.com/JaswanthRamN/Automotive-Sales-and-Service-Operations-Analytics-Platform)
 **Question:** Where are 8 car dealerships making and losing money?<br>
