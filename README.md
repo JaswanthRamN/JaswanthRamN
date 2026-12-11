@@ -28,4 +28,4 @@ My background in automobile engineering and information systems gives me a domai
 
 ## 📫 Connect
 
-[Portfolio](https://my-portfolio-iota-sable-42.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jaswanth-ram-nagabhyrava-0740151b3/) · [Medium](https://medium.com/@jaswanthram90) · jrnagabhy@gmail.com
+[Portfolio](https://jaswanth-ram-nagabhyrava.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jaswanth-ram-nagabhyrava-0740151b3/) · [Medium](https://medium.com/@jaswanthram90) · jrnagabhy@gmail.com
