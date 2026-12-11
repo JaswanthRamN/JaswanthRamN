@@ -55,6 +55,13 @@ Before that, I analyzed multi-branch automotive sales, service and inventory dat
 <a href="https://github.com/JaswanthRamN/supply-chain-digital-twin"><img src="https://raw.githubusercontent.com/JaswanthRamN/supply-chain-digital-twin/main/docs/images/control-tower-overview.png" alt="Supply Chain Operations Control Tower showing network fill rate dropping during a simulated supplier shutdown" width="100%"></a>
 <p align="center"><sub>Supply Chain Digital Twin: fill rate falls and recovers during a simulated supplier shutdown and demand spike</sub></p>
 
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/JaswanthRamN/Automotive-Sales-and-Service-Operations-Analytics-Platform"><img src="https://raw.githubusercontent.com/JaswanthRamN/Automotive-Sales-and-Service-Operations-Analytics-Platform/main/docs/images/operations-overview.png" alt="Automotive operations overview: revenue by body type, dealership profit, inventory aging, service revenue"></a><br><sub>Automotive operations: sales, inventory aging and service revenue across 8 dealerships</sub></td>
+<td width="50%"><a href="https://github.com/JaswanthRamN/Customer-Support-Performance-and-SLA-Compliance-Analytics-System"><img src="https://raw.githubusercontent.com/JaswanthRamN/Customer-Support-Performance-and-SLA-Compliance-Analytics-System/main/reports/eda/charts/04_sla_compliance.png" alt="SLA compliance by ticket priority for response, resolution and overall"></a><br><sub>Customer Support: response vs. resolution SLA compliance by priority</sub></td>
+</tr>
+</table>
+
 | Project | Focus |
 |:---|:---|
 | [**Supply Chain Digital Twin**](https://github.com/JaswanthRamN/supply-chain-digital-twin)<br><sub>Python · PostgreSQL · FastAPI · Streamlit</sub> | Disruption scenarios across 3 warehouses, 30 SKUs and 5 suppliers, with a control-tower dashboard |
