@@ -100,8 +100,8 @@ Each project starts with a business question and ends with an answer. All of the
 ## GitHub activity
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JaswanthRamN&show_icons=true&hide_border=true&count_private=true&theme=github_dark&hide=contribs" alt="Jaswanth's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaswanthRamN&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Most used languages" />
+<img height="165" src="https://raw.githubusercontent.com/JaswanthRamN/JaswanthRamN/output/stats.svg" alt="Jaswanth's GitHub stats" />
+<img height="165" src="https://raw.githubusercontent.com/JaswanthRamN/JaswanthRamN/output/top-langs.svg" alt="Most used languages" />
 <br/>
 <img src="https://streak-stats.demolab.com?user=JaswanthRamN&hide_border=true&theme=github-dark-blue" alt="GitHub streak" />
 </div>

@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Profile cards
 
 on:
   schedule:
@@ -14,6 +14,12 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - name: Build stats cards
+        run: python .github/scripts/cards.py dist
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
