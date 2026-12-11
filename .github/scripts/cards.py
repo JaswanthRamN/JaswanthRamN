@@ -19,10 +19,12 @@ while True:
     page += 1
 own = [r for r in repos if not r["fork"]]
 stars = sum(r["stargazers_count"] for r in own)
+SKIP = {"Jupyter Notebook", "Wolfram Language", "Roff", "Makefile", "Procfile", "Batchfile"}
 langs = {}
 for r in own:
     if r["archived"]: continue
     for k, v in api(r["languages_url"]).items():
+        if k in SKIP: continue
         langs[k] = langs.get(k, 0) + v
 user = api(f"https://api.github.com/users/{USER}")
 q = {"query": "query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions}}}}", "variables": {"u": USER}}
@@ -36,12 +38,13 @@ def card(w, h, title, body):
             f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="6" fill="{BG}" stroke="{BORDER}"/>'
             f'<text x="24" y="36" fill="{TITLE}" style="{FONT};font-size:18px;font-weight:600">{escape(title)}</text>{body}</svg>')
 
-rows = [("Contributions (last year)", contrib), ("Public repositories", len(own)), ("Stars earned", stars), ("Followers", user["followers"])]
-body = "".join(f'<text x="24" y="{72+i*28}" fill="{MUTED}" style="{FONT};font-size:14px">{escape(k)}</text>'
-               f'<text x="356" y="{72+i*28}" text-anchor="end" fill="{TEXT}" style="{FONT};font-size:14px;font-weight:600">{v:,}</text>'
+active = [r for r in own if not r["archived"]]
+rows = [("Contributions (last year)", contrib), ("Public projects", len(active)), ("Languages used", len(langs))]
+body = "".join(f'<text x="24" y="{80+i*32}" fill="{MUTED}" style="{FONT};font-size:14px">{escape(k)}</text>'
+               f'<text x="356" y="{80+i*32}" text-anchor="end" fill="{TEXT}" style="{FONT};font-size:14px;font-weight:600">{v:,}</text>'
                for i, (k, v) in enumerate(rows))
 os.makedirs(OUT, exist_ok=True)
-open(f"{OUT}/stats.svg", "w").write(card(380, 180, "GitHub stats", body))
+open(f"{OUT}/stats.svg", "w").write(card(380, 180, "GitHub at a glance", body))
 
 COLORS = {"Python": "#3572A5", "Jupyter Notebook": "#DA5B0B", "JavaScript": "#f1e05a", "TypeScript": "#3178c6", "HTML": "#e34c26",
           "CSS": "#663399", "SQL": "#e38c00", "PLpgSQL": "#336790", "TSQL": "#e38c00", "Shell": "#89e051", "R": "#198CE7",
