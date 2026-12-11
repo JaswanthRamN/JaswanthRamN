@@ -52,6 +52,9 @@ Before that, I analyzed multi-branch automotive sales, service and inventory dat
 
 ## 03 — Featured Work
 
+<a href="https://github.com/JaswanthRamN/supply-chain-digital-twin"><img src="https://raw.githubusercontent.com/JaswanthRamN/supply-chain-digital-twin/main/docs/images/control-tower-overview.png" alt="Supply Chain Operations Control Tower showing network fill rate dropping during a simulated supplier shutdown" width="100%"></a>
+<p align="center"><sub>Supply Chain Digital Twin: fill rate falls and recovers during a simulated supplier shutdown and demand spike</sub></p>
+
 | Project | Focus |
 |:---|:---|
 | [**Supply Chain Digital Twin**](https://github.com/JaswanthRamN/supply-chain-digital-twin)<br><sub>Python · PostgreSQL · FastAPI · Streamlit</sub> | Disruption scenarios across 3 warehouses, 30 SKUs and 5 suppliers, with a control-tower dashboard |
