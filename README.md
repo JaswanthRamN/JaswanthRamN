@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Jaswanth 👋
+# Jaswanth Ram Nagabhyrava
 
 <a href="https://jaswanth-ram-nagabhyrava.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Data+Analyst+%C2%B7+Baltimore%2C+MD;SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+Tableau;Turning+business+data+into+decisions;Open+to+Data+%26+BI+Analyst+roles" alt="Data Analyst · SQL · Python · Power BI · Tableau · Open to Data and BI Analyst roles" /></a>
 
@@ -65,7 +65,7 @@ Each project starts with a business question and ends with an answer. All of the
 ## See it in action
 
 <a href="https://github.com/JaswanthRamN/supply-chain-digital-twin"><img src="https://raw.githubusercontent.com/JaswanthRamN/supply-chain-digital-twin/main/docs/images/fill-rate-animation.gif" alt="Animated chart: share of orders filled on time drops to 44% during a simulated supplier shutdown and demand spike, then recovers, while extra cost climbs to $62.9K" width="100%"></a>
-<p align="center"><sub>Replay of the supply chain simulation: orders filled on time drop to 44% when a supplier shuts down during a demand spike, then recover</sub></p>
+<p align="center"><sub>Replay of the supply chain simulation (synthetic data): when a key supplier shuts down during a demand spike, the share of orders filled on time hits a low of 44% on the worst day and averages 85% over the full simulated period (vs. 99% normally). It is back above 95% twelve days after the spike ends.</sub></p>
 
 ---
 
@@ -102,14 +102,8 @@ Each project starts with a business question and ends with an answer. All of the
 <div align="center">
 <img height="165" src="https://raw.githubusercontent.com/JaswanthRamN/JaswanthRamN/output/stats.svg" alt="Jaswanth's GitHub stats" />
 <img height="165" src="https://raw.githubusercontent.com/JaswanthRamN/JaswanthRamN/output/top-langs.svg" alt="Most used languages" />
-<br/>
-<img src="https://streak-stats.demolab.com?user=JaswanthRamN&hide_border=true&theme=github-dark-blue" alt="GitHub streak" />
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JaswanthRamN/JaswanthRamN/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/JaswanthRamN/JaswanthRamN/output/github-contribution-grid-snake.svg" alt="Snake animation eating my GitHub contribution grid" width="100%" />
-</picture>
 
 ---
 
