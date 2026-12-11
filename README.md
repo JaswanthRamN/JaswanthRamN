@@ -62,8 +62,8 @@ Each project starts with a business question and ends with an answer. All of the
 
 ## See it in action
 
-<a href="https://github.com/JaswanthRamN/supply-chain-digital-twin"><img src="https://raw.githubusercontent.com/JaswanthRamN/supply-chain-digital-twin/main/docs/images/control-tower-overview.png" alt="Supply chain dashboard showing the order fill rate dropping during a simulated supplier shutdown and then recovering" width="100%"></a>
-<p align="center"><sub>Supply chain dashboard: the order fill rate drops during a simulated supplier shutdown, then recovers</sub></p>
+<a href="https://github.com/JaswanthRamN/supply-chain-digital-twin"><img src="https://raw.githubusercontent.com/JaswanthRamN/supply-chain-digital-twin/main/docs/images/fill-rate-animation.gif" alt="Animated chart: share of orders filled on time drops to 44% during a simulated supplier shutdown and demand spike, then recovers, while extra cost climbs to $62.9K" width="100%"></a>
+<p align="center"><sub>Replay of the supply chain simulation: orders filled on time drop to 44% when a supplier shuts down during a demand spike, then recover</sub></p>
 
 ---
 
