@@ -26,36 +26,36 @@ I turn messy business data into clear dashboards and answers people can act on.
 Each project starts with a business question and ends with an answer. All of them use sample (synthetic) or public data.
 
 ### 🚚 [Supply Chain Digital Twin](https://github.com/JaswanthRamN/supply-chain-digital-twin)
-**Question:** What happens to a warehouse network when a key supplier shuts down during a demand spike?
-**What I built:** A simulator of 3 warehouses, 30 products and 5 suppliers, with a live dashboard to compare "normal" vs. "disruption".
-**What I found:** Orders filled on time dropped from **99% to 85%** and costs **nearly tripled**. Keeping a little extra stock costs far less than running out.
+**Question:** What happens to a warehouse network when a key supplier shuts down during a demand spike?<br>
+**What I built:** A simulator of 3 warehouses, 30 products and 5 suppliers, with a live dashboard to compare "normal" vs. "disruption".<br>
+**What I found:** Orders filled on time dropped from **99% to 85%** and costs **nearly tripled**. Keeping a little extra stock costs far less than running out.<br>
 <sub>Python · SQL · FastAPI · Streamlit</sub>
 
 ### 🚗 [Car Dealership Sales & Service Analytics](https://github.com/JaswanthRamN/Automotive-Sales-and-Service-Operations-Analytics-Platform)
-**Question:** Where are 8 car dealerships making and losing money?
-**What I built:** A database, an automated daily data pipeline and a Power BI report covering sales, inventory and service.
-**What I found:** SUVs bring in **46% of sales revenue**, **62% of cars** have sat unsold for over 90 days, and only **42% of repairs** finish by the promised time.
+**Question:** Where are 8 car dealerships making and losing money?<br>
+**What I built:** A database, an automated daily data pipeline and a Power BI report covering sales, inventory and service.<br>
+**What I found:** SUVs bring in **46% of sales revenue**, **62% of cars** have sat unsold for over 90 days, and only **42% of repairs** finish by the promised time.<br>
 <sub>SQL · Python · Airflow · Power BI</sub>
 
 ### 🎧 [Customer Support Performance](https://github.com/JaswanthRamN/Customer-Support-Performance-and-SLA-Compliance-Analytics-System)
-**Question:** Is the support team keeping its promises to customers?
-**What I built:** An analysis of 10,000 support tickets with dashboards for response times, open tickets and customer satisfaction.
-**What I found:** The team **replies quickly (80% on time)** but **fixes slowly (54% on time)**, and **95% of open tickets** are already past their deadline.
+**Question:** Is the support team keeping its promises to customers?<br>
+**What I built:** An analysis of 10,000 support tickets with dashboards for response times, open tickets and customer satisfaction.<br>
+**What I found:** The team **replies quickly (80% on time)** but **fixes slowly (54% on time)**, and **95% of open tickets** are already past their deadline.<br>
 <sub>SQL · Python · Power BI</sub>
 
 ### 🛒 [Retail Sales & Revenue Dashboard](https://github.com/JaswanthRamN/Sales-Performance-Revenue-Analytics-Dashboard)
-**Question:** Is the business growing, and are customers coming back?
-**What I built:** A 5-page Power BI report on revenue, products, regions and customer retention.
-**What I found:** Profit grew **twice as fast as revenue** (3.2% vs. 1.6%), but **41% of customers** didn't return within 90 days, so keeping customers is the biggest opportunity.
+**Question:** Is the business growing, and are customers coming back?<br>
+**What I built:** A 5-page Power BI report on revenue, products, regions and customer retention.<br>
+**What I found:** Profit grew **twice as fast as revenue** (3.2% vs. 1.6%), but **41% of customers** didn't return within 90 days, so keeping customers is the biggest opportunity.<br>
 <sub>SQL · Python · Power BI</sub>
 
 ### ✅ [Data Quality Checker](https://github.com/JaswanthRamN/Data_Quality_Validation_Framework_backend)
-**Question:** How do you catch bad data before it ends up in a report?
-**What I built:** A tool where you upload a dataset and it flags missing values, outliers and rule violations automatically.
+**Question:** How do you catch bad data before it ends up in a report?<br>
+**What I built:** A tool where you upload a dataset and it flags missing values, outliers and rule violations automatically.<br>
 <sub>Python · FastAPI · React</sub>
 
 ### 🏎️ [F1 Lap Time Prediction](https://github.com/JaswanthRamN/Predicting-F1-Lap-Times-using-FastF1-and-Machine-Learning-2025-Season)
-**What I built:** A machine-learning model that predicts Formula 1 lap times from 2025 race data, accurate to about **0.4 seconds** on average.
+**What I built:** A machine-learning model that predicts Formula 1 lap times from 2025 race data, accurate to about **0.4 seconds** on average.<br>
 <sub>Python · scikit-learn</sub>
 
 ---
