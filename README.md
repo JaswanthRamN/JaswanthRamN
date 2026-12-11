@@ -1,77 +1,83 @@
 <div align="center">
 
-# JASWANTH RAM NAGABHYRAVA
+# Hi, I'm Jaswanth 👋
 
-### DATA ANALYST • BUSINESS INTELLIGENCE • SUPPLY CHAIN ANALYTICS
+**Data Analyst · Baltimore, MD**
 
-*Turning messy CRM and ERP data into decisions.*
+I turn messy business data into clear dashboards and answers people can act on.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-134E4A?style=for-the-badge&logo=vercel&logoColor=white)](https://jaswanth-ram-nagabhyrava.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaswanth-ram-nagabhyrava-0740151b3/)
-[![Email](https://img.shields.io/badge/EMAIL-475569?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jrnagabhy@gmail.com)
+[Portfolio](https://jaswanth-ram-nagabhyrava.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jaswanth-ram-nagabhyrava-0740151b3/) · [Email](mailto:jrnagabhy@gmail.com)
 
 </div>
 
 ---
 
-## 01 — About Me
+## About me
 
-Data Analyst at **Rishi Inc** (Mar 2024 – present) in Baltimore, MD. I build SQL, Python and dbt pipelines that integrate Salesforce CRM and NetSuite ERP, plus Power BI and Tableau dashboards and automated data-quality monitoring.
-
-Before that, I analyzed multi-branch automotive sales, service and inventory data at **Pioneer Auto World**. With an M.S. in Information Systems (UMBC) and a B.Tech in Automobile Engineering, I bring a domain edge to **automotive, manufacturing and supply chain analytics**.
-
-🔎 Open to **Data Analyst, BI Analyst and Supply Chain Analytics** roles.
-
----
-
-## 02 — Technology Stack
-
-### Data Analytics
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-### Business Intelligence
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-0D9488?style=for-the-badge)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-### Data Engineering
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### Enterprise Systems
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![NetSuite](https://img.shields.io/badge/NetSuite-1F4E79?style=for-the-badge&logo=oracle&logoColor=white)
+- 💼 **Data Analyst at Rishi Inc** (since March 2024). I connect sales (Salesforce) and finance (NetSuite) data, build Power BI and Tableau dashboards, and set up checks that catch bad data before it reaches a report.
+- 🚗 **Before that, at Pioneer Auto World**, I analyzed sales, service and inventory across multiple car dealership branches.
+- 🎓 **M.S. Information Systems (UMBC)** and **B.Tech Automobile Engineering**, so I understand both the data and the business behind it, especially in automotive, manufacturing and supply chain.
+- 🔎 **Open to** Data Analyst, BI Analyst and Supply Chain Analytics roles.
 
 ---
 
-## 03 — Featured Work
+## Projects
 
-<a href="https://github.com/JaswanthRamN/supply-chain-digital-twin"><img src="https://raw.githubusercontent.com/JaswanthRamN/supply-chain-digital-twin/main/docs/images/control-tower-overview.png" alt="Supply Chain Operations Control Tower showing network fill rate dropping during a simulated supplier shutdown" width="100%"></a>
-<p align="center"><sub>Supply Chain Digital Twin: fill rate falls and recovers during a simulated supplier shutdown and demand spike</sub></p>
+Each project starts with a business question and ends with an answer. All of them use sample (synthetic) or public data.
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/JaswanthRamN/Automotive-Sales-and-Service-Operations-Analytics-Platform"><img src="https://raw.githubusercontent.com/JaswanthRamN/Automotive-Sales-and-Service-Operations-Analytics-Platform/main/docs/images/operations-overview.png" alt="Automotive operations overview: revenue by body type, dealership profit, inventory aging, service revenue"></a><br><sub>Automotive operations: sales, inventory aging and service revenue across 8 dealerships</sub></td>
-<td width="50%"><a href="https://github.com/JaswanthRamN/Customer-Support-Performance-and-SLA-Compliance-Analytics-System"><img src="https://raw.githubusercontent.com/JaswanthRamN/Customer-Support-Performance-and-SLA-Compliance-Analytics-System/main/reports/eda/charts/04_sla_compliance.png" alt="SLA compliance by ticket priority for response, resolution and overall"></a><br><sub>Customer Support: response vs. resolution SLA compliance by priority</sub></td>
-</tr>
-</table>
+### 🚚 [Supply Chain Digital Twin](https://github.com/JaswanthRamN/supply-chain-digital-twin)
+**Question:** What happens to a warehouse network when a key supplier shuts down during a demand spike?
+**What I built:** A simulator of 3 warehouses, 30 products and 5 suppliers, with a live dashboard to compare "normal" vs. "disruption".
+**What I found:** Orders filled on time dropped from **99% to 85%** and costs **nearly tripled**. Keeping a little extra stock costs far less than running out.
+<sub>Python · SQL · FastAPI · Streamlit</sub>
 
-| Project | Focus |
+### 🚗 [Car Dealership Sales & Service Analytics](https://github.com/JaswanthRamN/Automotive-Sales-and-Service-Operations-Analytics-Platform)
+**Question:** Where are 8 car dealerships making and losing money?
+**What I built:** A database, an automated daily data pipeline and a Power BI report covering sales, inventory and service.
+**What I found:** SUVs bring in **46% of sales revenue**, **62% of cars** have sat unsold for over 90 days, and only **42% of repairs** finish by the promised time.
+<sub>SQL · Python · Airflow · Power BI</sub>
+
+### 🎧 [Customer Support Performance](https://github.com/JaswanthRamN/Customer-Support-Performance-and-SLA-Compliance-Analytics-System)
+**Question:** Is the support team keeping its promises to customers?
+**What I built:** An analysis of 10,000 support tickets with dashboards for response times, open tickets and customer satisfaction.
+**What I found:** The team **replies quickly (80% on time)** but **fixes slowly (54% on time)**, and **95% of open tickets** are already past their deadline.
+<sub>SQL · Python · Power BI</sub>
+
+### 🛒 [Retail Sales & Revenue Dashboard](https://github.com/JaswanthRamN/Sales-Performance-Revenue-Analytics-Dashboard)
+**Question:** Is the business growing, and are customers coming back?
+**What I built:** A 5-page Power BI report on revenue, products, regions and customer retention.
+**What I found:** Profit grew **twice as fast as revenue** (3.2% vs. 1.6%), but **41% of customers** didn't return within 90 days, so keeping customers is the biggest opportunity.
+<sub>SQL · Python · Power BI</sub>
+
+### ✅ [Data Quality Checker](https://github.com/JaswanthRamN/Data_Quality_Validation_Framework_backend)
+**Question:** How do you catch bad data before it ends up in a report?
+**What I built:** A tool where you upload a dataset and it flags missing values, outliers and rule violations automatically.
+<sub>Python · FastAPI · React</sub>
+
+### 🏎️ [F1 Lap Time Prediction](https://github.com/JaswanthRamN/Predicting-F1-Lap-Times-using-FastF1-and-Machine-Learning-2025-Season)
+**What I built:** A machine-learning model that predicts Formula 1 lap times from 2025 race data, accurate to about **0.4 seconds** on average.
+<sub>Python · scikit-learn</sub>
+
+---
+
+## See it in action
+
+<a href="https://github.com/JaswanthRamN/supply-chain-digital-twin"><img src="https://raw.githubusercontent.com/JaswanthRamN/supply-chain-digital-twin/main/docs/images/control-tower-overview.png" alt="Supply chain dashboard showing the order fill rate dropping during a simulated supplier shutdown and then recovering" width="100%"></a>
+<p align="center"><sub>Supply chain dashboard: the order fill rate drops during a simulated supplier shutdown, then recovers</sub></p>
+
+---
+
+## Skills
+
+| Area | Tools |
 |:---|:---|
-| [**Supply Chain Digital Twin**](https://github.com/JaswanthRamN/supply-chain-digital-twin)<br><sub>Python · PostgreSQL · FastAPI · Streamlit</sub> | Disruption scenarios across 3 warehouses, 30 SKUs and 5 suppliers, with a control-tower dashboard |
-| [**Automotive Sales & Service Analytics**](https://github.com/JaswanthRamN/Automotive-Sales-and-Service-Operations-Analytics-Platform)<br><sub>PostgreSQL · Airflow · Power BI</sub> | Star schema, quality-gated Airflow ETL, 3-page Power BI report |
-| [**Customer Support SLA Analytics**](https://github.com/JaswanthRamN/Customer-Support-Performance-and-SLA-Compliance-Analytics-System)<br><sub>SQL · Python · Power BI</sub> | Governed SLA, backlog and CSAT metrics reconciled in Python and SQL |
-| [**Sales Performance & Revenue Dashboard**](https://github.com/JaswanthRamN/Sales-Performance-Revenue-Analytics-Dashboard)<br><sub>Python · SQL · Power BI</sub> | Revenue, retention and churn in a 5-page Power BI report |
-| [**Data Quality Validation Framework**](https://github.com/JaswanthRamN/Data_Quality_Validation_Framework_backend)<br><sub>FastAPI · Redis · React</sub> | Z-score, IQR and rule-based validation API with anomaly detection |
+| **Analysis** | SQL, Python (Pandas), Excel |
+| **Dashboards** | Power BI (DAX), Tableau, Streamlit |
+| **Data pipelines** | PostgreSQL, dbt, Airflow, Docker |
+| **Business systems** | Salesforce, NetSuite |
 
 ---
 
-## 04 — Currently Building
+## Let's talk
 
-🔭 Run history and recovery-time analysis for the [Supply Chain Digital Twin](https://github.com/JaswanthRamN/supply-chain-digital-twin)
+I'm happy to chat about analytics roles or any of these projects. [Email me](mailto:jrnagabhy@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/jaswanth-ram-nagabhyrava-0740151b3/).
