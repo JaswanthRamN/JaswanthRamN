@@ -4,7 +4,7 @@
 
 My background in automobile engineering and information systems gives me a domain edge for **automotive, manufacturing, and supply chain analytics**.
 
-- 💼 Data Analyst at **Nimbus Labs LLC** (Mar 2024 – present): Salesforce CRM + NetSuite ERP integration, Power BI/Tableau reporting, data-quality monitoring
+- 💼 Data Analyst at **Rishi Inc** (Mar 2024 – present): Salesforce CRM + NetSuite ERP integration, Power BI/Tableau reporting, data-quality monitoring
 - 🚗 Previously Data Analyst at **Pioneer Auto World** (India): multi-branch sales, service and inventory analytics, time-series forecasting
 - 🎓 M.S. Information Systems, **UMBC** · B.Tech Automobile Engineering, **Hindustan Institute of Technology and Science**
 - 🔎 Open to **Data Analyst, BI Analyst and Supply Chain Analytics** roles
