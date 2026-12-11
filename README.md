@@ -1,19 +1,39 @@
 # Hi, I'm Jaswanth Ram Nagabhyrava 👋
 
-**Data Analyst** in Baltimore, MD. I turn messy CRM and ERP data into decisions. I build SQL, Python and dbt pipelines, Power BI and Tableau dashboards, and automated data-quality checks.
+**Data Analyst** · Baltimore, MD · [Portfolio](https://jaswanth-ram-nagabhyrava.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jaswanth-ram-nagabhyrava-0740151b3/) · [Email](mailto:jrnagabhy@gmail.com)
+
+I turn messy CRM and ERP data into decisions. I build SQL, Python and dbt pipelines, Power BI and Tableau dashboards, and automated data-quality checks.
 
 My background in automobile engineering and information systems gives me a domain edge for **automotive, manufacturing, and supply chain analytics**.
 
 - 💼 Data Analyst at **Rishi Inc** (Mar 2024 – present): Salesforce CRM + NetSuite ERP integration, Power BI/Tableau reporting, data-quality monitoring
 - 🚗 Previously Data Analyst at **Pioneer Auto World** (India): multi-branch sales, service and inventory analytics, time-series forecasting
 - 🎓 M.S. Information Systems, **UMBC** · B.Tech Automobile Engineering, **Hindustan Institute of Technology and Science**
+- 🔭 Currently adding run history and recovery-time analysis to the [Supply Chain Digital Twin](https://github.com/JaswanthRamN/supply-chain-digital-twin)
 - 🔎 Open to **Data Analyst, BI Analyst and Supply Chain Analytics** roles
 
 ## 🛠️ Toolkit
 
-**Analysis & BI:** SQL · Python (Pandas, NumPy, scikit-learn) · Power BI (DAX, Power Query) · Tableau · Excel
-**Data engineering:** dbt · Airflow · PostgreSQL · SQLite · FastAPI · Docker
-**Business systems:** Salesforce CRM · NetSuite ERP
+**Analysis & BI**<br>
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+
+**Data engineering**<br>
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+
+**Business systems**<br>
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat&logo=salesforce&logoColor=white)
+![NetSuite](https://img.shields.io/badge/NetSuite-1F4E79?style=flat&logo=oracle&logoColor=white)
 
 ## 📌 Featured projects
 
