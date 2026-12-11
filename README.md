@@ -2,11 +2,13 @@
 
 # Hi, I'm Jaswanth 👋
 
-**Data Analyst · Baltimore, MD**
+<a href="https://jaswanth-ram-nagabhyrava.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Data+Analyst+%C2%B7+Baltimore%2C+MD;SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+Tableau;Turning+business+data+into+decisions;Open+to+Data+%26+BI+Analyst+roles" alt="Data Analyst · SQL · Python · Power BI · Tableau · Open to Data and BI Analyst roles" /></a>
 
 I turn messy business data into clear dashboards and answers people can act on.
 
-[Portfolio](https://jaswanth-ram-nagabhyrava.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jaswanth-ram-nagabhyrava-0740151b3/) · [Email](mailto:jrnagabhy@gmail.com)
+<a href="https://jaswanth-ram-nagabhyrava.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/jaswanth-ram-nagabhyrava-0740151b3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:jrnagabhy@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -69,12 +71,45 @@ Each project starts with a business question and ends with an answer. All of the
 
 ## Skills
 
-| Area | Tools |
-|:---|:---|
-| **Analysis** | SQL, Python (Pandas), Excel |
-| **Dashboards** | Power BI (DAX), Tableau, Streamlit |
-| **Data pipelines** | PostgreSQL, dbt, Airflow, Docker |
-| **Business systems** | Salesforce, NetSuite |
+<table>
+<tr><td><b>Analysis</b></td><td>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+</td></tr>
+<tr><td><b>Dashboards</b></td><td>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+</td></tr>
+<tr><td><b>Data pipelines</b></td><td>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt" />
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</td></tr>
+<tr><td><b>Business systems</b></td><td>
+<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce" />
+<img src="https://img.shields.io/badge/NetSuite-1F2937?style=flat-square&logo=oracle&logoColor=white" alt="NetSuite" />
+</td></tr>
+</table>
+
+---
+
+## GitHub activity
+
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=JaswanthRamN&show_icons=true&hide_border=true&count_private=true&theme=github_dark&hide=contribs" alt="Jaswanth's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaswanthRamN&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Most used languages" />
+<br/>
+<img src="https://streak-stats.demolab.com?user=JaswanthRamN&hide_border=true&theme=github-dark-blue" alt="GitHub streak" />
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JaswanthRamN/JaswanthRamN/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/JaswanthRamN/JaswanthRamN/output/github-contribution-grid-snake.svg" alt="Snake animation eating my GitHub contribution grid" width="100%" />
+</picture>
 
 ---
 
