@@ -65,7 +65,7 @@ Each project starts with a business question and ends with an answer. All of the
 ## See it in action
 
 <a href="https://github.com/JaswanthRamN/supply-chain-digital-twin"><img src="https://raw.githubusercontent.com/JaswanthRamN/supply-chain-digital-twin/main/docs/images/fill-rate-animation.gif" alt="Animated chart: share of orders filled on time drops to 44% during a simulated supplier shutdown and demand spike, then recovers, while extra cost climbs to $62.9K" width="100%"></a>
-<p align="center"><sub>Replay of the supply chain simulation (synthetic data): when a key supplier shuts down during a demand spike, the share of orders filled on time hits a low of 44% on the worst day and averages 85% over the full simulated period (vs. 99% normally). It is back above 95% twelve days after the spike ends.</sub></p>
+<p align="center"><sub>Replay of one simulated run (synthetic data, seed 42): when a key supplier shuts down during a demand spike, orders filled on time hit a low of 44% on the worst day and are back above 95% twelve days after the spike ends. Averaged over 30 runs, fill rate is 85% during the disruption vs. 99% normally.</sub></p>
 
 ---
 
