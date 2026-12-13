@@ -27,7 +27,7 @@ I turn messy business data into clear dashboards and answers people can act on.
 
 Each project starts with a business question and ends with an answer. All of them use sample (synthetic) or public data.
 
-### 🚚 [Supply Chain Digital Twin](https://github.com/JaswanthRamN/supply-chain-digital-twin)
+### 🚚 [Supply Chain Digital Twin](https://github.com/JaswanthRamN/Supply-Chain-Digital-Twin)
 **Question:** What happens to a warehouse network when a key supplier shuts down during a demand spike?<br>
 **What I built:** A simulator of 3 warehouses, 30 products and 5 suppliers, with a live dashboard to compare "normal" vs. "disruption".<br>
 **What I found:** Orders filled on time dropped from **99% to 85%** and costs **nearly tripled**. Keeping a little extra stock costs far less than running out.<br>
@@ -64,7 +64,7 @@ Each project starts with a business question and ends with an answer. All of the
 
 ## See it in action
 
-<a href="https://github.com/JaswanthRamN/supply-chain-digital-twin"><img src="https://raw.githubusercontent.com/JaswanthRamN/supply-chain-digital-twin/main/docs/images/fill-rate-animation.gif" alt="Animated chart: share of orders filled on time drops to 44% during a simulated supplier shutdown and demand spike, then recovers, while extra cost climbs to $62.9K" width="100%"></a>
+<a href="https://github.com/JaswanthRamN/Supply-Chain-Digital-Twin"><img src="https://raw.githubusercontent.com/JaswanthRamN/supply-chain-digital-twin/main/docs/images/fill-rate-animation.gif" alt="Animated chart: share of orders filled on time drops to 44% during a simulated supplier shutdown and demand spike, then recovers, while extra cost climbs to $62.9K" width="100%"></a>
 <p align="center"><sub>Replay of one simulated run (synthetic data, seed 42): when a key supplier shuts down during a demand spike, orders filled on time hit a low of 44% on the worst day and are back above 95% twelve days after the spike ends. Averaged over 30 runs, fill rate is 85% during the disruption vs. 99% normally.</sub></p>
 
 ---
